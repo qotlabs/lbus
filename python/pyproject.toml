@@ -1,0 +1,8 @@
+[build-system]
+requires = [
+    "setuptools>=42",
+    "wheel",
+    "cmake>=3.22",
+]
+build-backend = "setuptools.build_meta"
+license = "LGPL-3.0-or-later"

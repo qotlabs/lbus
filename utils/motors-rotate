@@ -1,0 +1,14 @@
+#!/bin/bash
+
+motors="./motors"
+
+again=y
+while [ "$again" = "y" ]
+do
+	${motors} $1 move 0
+	${motors} $1 move 180
+	#echo "One more time? (y/n)"
+	#read again
+	again=y
+done
+

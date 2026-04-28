@@ -1,0 +1,37 @@
+#!/bin/bash
+
+motors="./motors"
+
+angle=0
+while true; do
+	echo -n "Enter command: "
+	read -n 1 cmd
+	echo
+	case ${cmd} in
+		"w" )	# angle += 10
+		angle=`echo "scale=1; ${angle} + 10" | bc`
+		;;
+		"q" )	# angle -= 10
+		angle=`echo "scale=1; ${angle} - 10" | bc`
+		;;
+		"s" )	# agnle += 1
+		angle=`echo "scale=1; ${angle} + 1" | bc`
+		;;
+		"a" )	# angle -= 1
+		angle=`echo "scale=1; ${angle} - 1" | bc`
+		;;
+		"x" )	# angle += 0.1
+		angle=`echo "scale=1; ${angle} + 0.1" | bc`
+		;;
+		"z" )	# angle -= 0.1
+		angle=`echo "scale=1; ${angle} - 0.1" | bc`
+		;;
+		"0" )	# angle = 0
+		angle=0
+		;;
+		* )
+		echo "Wrong command. Ignored..."
+	esac
+	echo "Move to ${angle}"
+	${motors} $1 move ${angle}
+done

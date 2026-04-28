@@ -1,0 +1,37 @@
+# File extensions
+*.o
+*.ko
+*.core
+*.swp
+*.dat
+*.log
+*.*~
+*.pro.user*
+*.creator.user*
+*.autosave
+*.qm
+*.d
+*.a
+*.so
+*.so.*
+
+# Files generated while making deb packages
+*.deb
+*.ddeb
+*.tar.*z
+*.dsc
+*.buildinfo
+*.changes
+tmp/
+md5sums
+
+# Other files
+lbus/version.h
+CMakeLists.txt.user
+
+# Folders
+doc/
+build-*/
+build/
+*.egg-info/
+.qtc_clangd/

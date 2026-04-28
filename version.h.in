@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// SPDX-FileCopyrightText: Copyright (c) 2019-2026 Quantum Optical Technologies Laboratories
+// SPDX-FileContributor: Gleb Struchalin <struchalin.gleb@physics.msu.ru>
+
+#pragma once
+
+namespace lbus::version
+{
+
+constexpr unsigned major = @lbus_VERSION_MAJOR@; ///< Major version number.
+constexpr unsigned minor = @lbus_VERSION_MINOR@; ///< Minor version number.
+constexpr unsigned patch = @lbus_VERSION_PATCH@; ///< Patch version number.
+constexpr const char *str = "@lbus_VERSION@"; ///< String representation of full version.
+
+} // namespace lbus::version
